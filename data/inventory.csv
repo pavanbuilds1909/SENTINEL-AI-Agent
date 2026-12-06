@@ -1,0 +1,5 @@
+product,current_stock,required_stock,unit
+Processor,300,200,units
+RAM,500,300,units
+Battery,600,400,units
+Display,250,200,units

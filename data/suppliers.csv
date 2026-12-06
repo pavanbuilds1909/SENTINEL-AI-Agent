@@ -1,0 +1,13 @@
+supplier_id,supplier_name,product,price,delivery_days,reliability,available_stock,status
+S001,TechSource,Processor,5000,2,95,500,Active
+S002,GlobalComponents,Processor,5500,3,90,400,Active
+S003,ElectroHub,Processor,4800,5,85,600,Active
+S004,PrimeTech,Processor,5200,2,98,300,Active
+S005,MemoryWorld,RAM,2000,2,96,800,Active
+S006,ByteSupply,RAM,2200,3,92,600,Active
+S007,CoreParts,RAM,1900,5,85,700,Active
+S008,PowerTech,Battery,1500,3,95,900,Active
+S009,EnergySource,Battery,1400,4,88,700,Active
+S010,VoltSystems,Battery,1600,2,97,500,Active
+S011,DisplayPro,Display,3000,2,94,500,Active
+S012,ScreenTech,Display,2800,4,89,600,Active
